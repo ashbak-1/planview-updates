@@ -5,5 +5,19 @@
     <link>https://ashbak-1.github.io/planview-updates/appcast.xml</link>
     <description>Plan View for Mac updates</description>
     <language>en</language>
+    <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Sat, 05 Dec 2026 22:49:37 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <enclosure
+          url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.0-build2/PlanView-1.1.0.zip"
+          sparkle:version="2"
+          sparkle:shortVersionString="1.1.0"
+          length="17981842"
+          type="application/octet-stream"
+          sparkle:edSignature="3KzBBrDPWrhV56Q8bYbR6aWXVOuG16C/qoLU6jjhV1SaxDhwOaJRRtj7uZ1x7q4h/bYYKY+144pz9CPhVRWsAQ==" />
+    </item>
   </channel>
 </rss>
