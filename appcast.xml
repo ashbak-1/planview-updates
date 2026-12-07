@@ -11,6 +11,7 @@
       <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><strong>Claude Code and Google Antigravity are found automatically.</strong> Claude Subscription via Claude Code and Google Antigravity (Handoff) now find the <code>claude</code> or <code>agy</code> program in the usual install folders and show Ready instead of Runtime missing. If yours is somewhere else, choose <strong>Choose…</strong> next to Local Executable Path in Settings › AI Project Assistant.</li></ul>]]></description>
       <enclosure
           url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.4-build6/PlanView-1.1.4.zip"
           sparkle:version="6"
@@ -25,6 +26,7 @@
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><strong>A new app icon.</strong> Plan View has a cleaner icon: the coloured task bars and milestone on a dark tile, without the task-list column.</li></ul>]]></description>
       <enclosure
           url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.3-build5/PlanView-1.1.3.zip"
           sparkle:version="5"
@@ -39,6 +41,7 @@
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><strong>Easier to move timeline items between lanes.</strong> Grab a bar or milestone by its name to drag it to another lane. To move only its label, select the item first, then drag the label. Drag an item below the last lane and drop it on "Drop here for a new lane" to start a new lane, even on a timeline that has no lanes yet.</li></ul>]]></description>
       <enclosure
           url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.2-build4/PlanView-1.1.2.zip"
           sparkle:version="4"
@@ -53,6 +56,7 @@
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><strong>Drag tasks by a grip in its own lane.</strong> The six-dot grip now sits in a tinted lane at the left edge of the table, beside the row number. Rest the pointer on it and the dots ripple. Turn it off with Settings › Table › Separate grip lane.</li><li><strong>Clearer pane dividers.</strong> The handle on a divider between panes now sits at its left end, is always visible, and pulses when you rest the pointer on it, like the handle between the table and the Gantt chart.</li><li><strong>Smoother resizing on iPad</strong> with one pane open.</li></ul>]]></description>
       <enclosure
           url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.1-build3/PlanView-1.1.1.zip"
           sparkle:version="3"
@@ -67,6 +71,7 @@
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p><strong>Panes in Gantt Schedule.</strong> Divide the task table and Gantt chart into up to three stacked panes, each scrolling up and down on its own, so you can work at the bottom of a long plan while you keep the top in view. Drag the handle at the top of the Gantt's scroll bar, choose View › Panes › Split into Panes, or right-click a row and choose Open Pane Here. You can also add a Panes button to the toolbar with View › Customize Toolbar. Columns, zoom, selection and sideways scrolling stay shared, and you can drag dependency links between panes. Panes are remembered for each document on this Mac.</p>]]></description>
       <enclosure
           url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.0-build2/PlanView-1.1.0.zip"
           sparkle:version="2"
