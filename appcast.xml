@@ -6,6 +6,20 @@
     <description>Plan View for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.4</title>
+      <pubDate>Mon, 07 Dec 2026 06:30:16 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <enclosure
+          url="https://github.com/ashbak-1/planview-updates/releases/download/v1.1.4-build6/PlanView-1.1.4.zip"
+          sparkle:version="6"
+          sparkle:shortVersionString="1.1.4"
+          length="17928597"
+          type="application/octet-stream"
+          sparkle:edSignature="2Ot+XhDIOPlfk/luBiw91ZWl3pelttAz93E2egiNBI4w2aBrGTifL0XisL3DXpHe8laOvXAdOXtZM9BwX+tlDA==" />
+    </item>
+    <item>
       <title>Version 1.1.3</title>
       <pubDate>Mon, 07 Dec 2026 04:39:14 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
